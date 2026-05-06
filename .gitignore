@@ -1,0 +1,24 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+
+# Flutter
+build/
+.dart_tool/
+ios/Pods/
+android/.gradle/
+android/app/build/
+pubspec.lock
+
+# Config secrets (NEVER commit)
+appsettings.*.json
+.env
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
